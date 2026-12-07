@@ -1,4 +1,7 @@
 <?php
-function totalPrice($price, $qty) { return $price * $qty; }
-echo totalPrice(50, 2);
-?>git
+function checkDiscount($total) {
+    if ($total >= 100) return $total - 10;
+    return $total;
+}
+echo "After discount: " . checkDiscount(120);
+?>
